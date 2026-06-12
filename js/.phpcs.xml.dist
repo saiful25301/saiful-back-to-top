@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="WordPress Plugin Coding Standards">
+    <description>Custom ruleset for WordPress plugins.</description>
+    <rule ref="WordPress"/>
+    <exclude-name ref="WordPress.Files.FileName"/>
+</ruleset>
